@@ -48,5 +48,13 @@
     "@tradejs/core": "^3.0.1",
     "@tradejs/strategy-kit": "^3.0.1",
     "@tradejs/types": "^3.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TradeJS-Dev/TradeJS-Strategy-Impulse-Fade.git"
+  },
+  "homepage": "https://github.com/TradeJS-Dev/TradeJS-Strategy-Impulse-Fade#readme",
+  "bugs": {
+    "url": "https://github.com/TradeJS-Dev/TradeJS-Strategy-Impulse-Fade/issues"
   }
 }
