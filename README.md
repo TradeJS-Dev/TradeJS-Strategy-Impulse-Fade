@@ -2,6 +2,14 @@
 
 Research-only TradeJS strategy for Bybit linear USDT perpetuals on closed M15 bars. It implements rule 98969 and only opens shorts. The filter requires a four-hour gain of at least 4%, a close in [60%, 70%) of the candle range and turnover at least five times the 20-bar average including this candle.
 
+> **[Trading risks](https://docs.tradejs.dev/introduction/trading-risks)**
+>
+> Strategy signals and settings do not constitute investment advice.
+> Backtests simulate trades on historical data and cannot guarantee future returns.
+> You can lose your entire trading capital. Leverage magnifies losses.
+> Software errors and connection or exchange failures can disrupt automated orders.
+> You are responsible for your settings, risk limits and trading decisions.
+
 Pass the stock TradeJS backtest runner a frozen, continuous instrument history and aligned BTC bars. The caller must attach these fields to each signal candle from the same closed Bybit snapshot.
 
 - `bybitSymbol` identifies the USDT contract. BTC is excluded from entries.
